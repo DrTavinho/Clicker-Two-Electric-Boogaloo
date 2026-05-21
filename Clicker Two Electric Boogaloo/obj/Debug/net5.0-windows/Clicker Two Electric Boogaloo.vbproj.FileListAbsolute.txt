@@ -1,0 +1,19 @@
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\bin\Debug\net5.0-windows\Clicker Two Electric Boogaloo.exe
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\bin\Debug\net5.0-windows\Clicker Two Electric Boogaloo.deps.json
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\bin\Debug\net5.0-windows\Clicker Two Electric Boogaloo.runtimeconfig.json
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\bin\Debug\net5.0-windows\Clicker Two Electric Boogaloo.runtimeconfig.dev.json
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\bin\Debug\net5.0-windows\Clicker Two Electric Boogaloo.dll
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\bin\Debug\net5.0-windows\ref\Clicker Two Electric Boogaloo.dll
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\bin\Debug\net5.0-windows\Clicker Two Electric Boogaloo.pdb
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.vbprojAssemblyReference.cache
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker_Two_Electric_Boogaloo.Form1.resources
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.vbproj.GenerateResource.cache
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.AssemblyInfoInputs.cache
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.AssemblyInfo.vb
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.vbproj.CoreCompileInputs.cache
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.dll
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\ref\Clicker Two Electric Boogaloo.dll
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.pdb
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker Two Electric Boogaloo.genruntimeconfig.cache
+C:\Users\Gustavo\Desktop\MeusJogos\Clicker Two Electric Boogaloo\Clicker Two Electric Boogaloo\obj\Debug\net5.0-windows\Clicker_Two_Electric_Boogaloo.Resources.resources

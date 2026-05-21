@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "Clicker Two Electric Boogaloo/1.0.0": {
+        "runtime": {
+          "Clicker Two Electric Boogaloo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Clicker Two Electric Boogaloo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
